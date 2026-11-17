@@ -62,6 +62,12 @@ pygmentsCodefencesGuessSyntax = true
 
 [[menu.main]]
     parent = "conferences"
+    name = "2027 - Milan"
+    url = "conferences/2027_milan"
+    weight = 6
+
+[[menu.main]]
+    parent = "conferences"
     name = "2026 - Blacksburg"
     url = "conferences/2026_blacksburg"
     weight = 5
